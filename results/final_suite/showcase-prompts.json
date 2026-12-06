@@ -82,7 +82,8 @@
         "correct": false,
         "reason": "expected bus>=4, found 1"
       }
-    }
+    },
+    "figure": "showcase.png"
   },
   {
     "split": "public_geneval",
@@ -167,7 +168,8 @@
         "correct": false,
         "reason": "expected tie>=1, found 0"
       }
-    }
+    },
+    "figure": "showcase.png"
   },
   {
     "split": "public_geneval",
@@ -252,6 +254,631 @@
         "correct": false,
         "reason": "expected bear>=1, found 0\nno target for bench to be left of"
       }
-    }
+    },
+    "figure": "showcase.png"
+  },
+  {
+    "split": "test_comp_ood",
+    "tag": "composition",
+    "prompt": "2 birds above 3 horses",
+    "id": "102b6d7edc655690",
+    "slot": 1,
+    "seed": 17778706668646,
+    "label": "Composition OOD",
+    "selection": "curated E4 success",
+    "criterion": "independent Mask2Former exact counts",
+    "tiles": {
+      "e0": {
+        "source_png": "phase12/e0/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "1e6fc17f29b89e7432fc26da1202d90048e22ef7dba6a98354e47d92fb569257",
+        "box_xyxy": [
+          14,
+          2034,
+          526,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.8500963449478149
+      },
+      "e1": {
+        "source_png": "final_suite/e1/eval/step_400/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "388e1eb0406f5ef9297a7e6bab4e5d6a14a3032077217a68a59f1633e162fa6b",
+        "box_xyxy": [
+          542,
+          2034,
+          1054,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 1,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 1,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.8251558542251587
+      },
+      "e2": {
+        "source_png": "final_suite/e2/eval/step_400/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "d3e58aac4e94b000534873c8fb9030d87714eeefeacbd2563e6fc94b773f6ea1",
+        "box_xyxy": [
+          1070,
+          2034,
+          1582,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.809997022151947
+      },
+      "e3": {
+        "source_png": "final_suite/e3/eval/step_400/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "f956f98ef4a43149c012bce857d501fac0ac69da3270b06bce06ef4f67aff430",
+        "box_xyxy": [
+          1598,
+          2034,
+          2110,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.7837442755699158
+      },
+      "e4": {
+        "source_png": "final_suite/e4/eval/step_400/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "e334d0937912a4f0ce177db938d3ccca983d1147803aa0115e91024ef9bdfdc5",
+        "box_xyxy": [
+          2126,
+          2034,
+          2638,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 1,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 1,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.8499388098716736
+      },
+      "e5": {
+        "source_png": "final_suite/e5/eval/step_400/test_comp_ood/102b6d7edc655690/1.png",
+        "sha256": "7da00f5f537de3c45ce656eef26a46fe9860ed875d7e3dd46c27e6ffeceb8bc2",
+        "box_xyxy": [
+          2654,
+          2034,
+          3166,
+          2546
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "pickscore": 0.8469666242599487
+      }
+    },
+    "figure": "showcase.png"
+  },
+  {
+    "split": "val_id",
+    "tag": "composition",
+    "prompt": "5 apples above 3 chairs",
+    "id": "34859bcf9bda6c4a",
+    "slot": 1,
+    "seed": 57748449369051,
+    "label": "ID validation",
+    "selection": "curated E4 success",
+    "criterion": "OWL-ViT joint accuracy",
+    "tiles": {
+      "e0": {
+        "source_png": "phase12/e0/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "8c89b41bf420354469ab424cc294073836404deb468563e104194e5c6b1ba4df",
+        "box_xyxy": [
+          14,
+          2646,
+          526,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 1,
+          "rel_acc": 1,
+          "joint_acc": 1
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "pickscore": 0.9109554886817932
+      },
+      "e1": {
+        "source_png": "final_suite/e1/eval/step_400/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "085dda2ac48ae9ef30104df517ac41e6f8610dd9af962644f44f5b0e4b680416",
+        "box_xyxy": [
+          542,
+          2646,
+          1054,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "pickscore": 0.9152093529701233
+      },
+      "e2": {
+        "source_png": "final_suite/e2/eval/step_400/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "04897234b5bb42925d92ce904114ea7e7178f31c4b385972a85d1c98f2a7a712",
+        "box_xyxy": [
+          1070,
+          2646,
+          1582,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 1,
+          "joint_acc": 0
+        },
+        "pickscore": 0.9176293611526489
+      },
+      "e3": {
+        "source_png": "final_suite/e3/eval/step_400/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "54f2f1aa2900a85c7c2ea702293745c34b24a20b9bee7f6222f10573c49676c7",
+        "box_xyxy": [
+          1598,
+          2646,
+          2110,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "pickscore": 0.8814787268638611
+      },
+      "e4": {
+        "source_png": "final_suite/e4/eval/step_400/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "00aebf998aed97d6f858f9be0cb099e34e8545cba63bc9c250a24c9947dca39c",
+        "box_xyxy": [
+          2126,
+          2646,
+          2638,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 0,
+          "rel_acc": 0,
+          "joint_acc": 0
+        },
+        "owl": {
+          "count_acc": 1,
+          "rel_acc": 1,
+          "joint_acc": 1
+        },
+        "pickscore": 0.8951095938682556
+      },
+      "e5": {
+        "source_png": "final_suite/e5/eval/step_400/val_id/34859bcf9bda6c4a/1.png",
+        "sha256": "d8454ffcc8dde9b1921cfdba04bc1f4bff069ce8a6e83f24f47c9c15df9abfaa",
+        "box_xyxy": [
+          2654,
+          2646,
+          3166,
+          3158
+        ],
+        "geneval": {
+          "count_acc": 1,
+          "rel_acc": 1,
+          "joint_acc": 1
+        },
+        "owl": {
+          "count_acc": 1,
+          "rel_acc": 1,
+          "joint_acc": 1
+        },
+        "pickscore": 0.9160909056663513
+      }
+    },
+    "figure": "showcase.png"
+  },
+  {
+    "split": "public_geneval",
+    "tag": "colors",
+    "prompt": "a photo of a red zebra",
+    "prompt_index": 273,
+    "slot": 1,
+    "seed": 91293921772741,
+    "label": "GenEval · Color",
+    "selection": "curated E4 success",
+    "criterion": "official GenEval task",
+    "tiles": {
+      "e0": {
+        "source_png": "final_suite/public_geneval/e0/00273/samples/00001.png",
+        "sha256": "6ae02e41de1cba6cf3f625d14367fbd80b2974619b2aeb909d7325ce6229b0e5",
+        "box_xyxy": [
+          14,
+          198,
+          526,
+          710
+        ],
+        "correct": false,
+        "reason": "expected red zebra>=1, found 0 red; and 1 brown"
+      },
+      "e1": {
+        "source_png": "final_suite/public_geneval/e1/00273/samples/00001.png",
+        "sha256": "999363e31546b0f94dd44f8392858c23ef9d7362da1b05bf605c33b9169df4cf",
+        "box_xyxy": [
+          542,
+          198,
+          1054,
+          710
+        ],
+        "correct": false,
+        "reason": "expected red zebra>=1, found 0 red; and 1 brown"
+      },
+      "e2": {
+        "source_png": "final_suite/public_geneval/e2/00273/samples/00001.png",
+        "sha256": "ed26df0e8f7a8f2cc7fb97d014d9914f2e6322f3215bd95df8a9dcb1cac635a1",
+        "box_xyxy": [
+          1070,
+          198,
+          1582,
+          710
+        ],
+        "correct": false,
+        "reason": "expected red zebra>=1, found 0 red; and 1 green"
+      },
+      "e3": {
+        "source_png": "final_suite/public_geneval/e3/00273/samples/00001.png",
+        "sha256": "76dc8314c0fe9c083e76882f3be715eb33094aa1b672fccbc466676b501203d7",
+        "box_xyxy": [
+          1598,
+          198,
+          2110,
+          710
+        ],
+        "correct": false,
+        "reason": "expected red zebra>=1, found 0 red; and 1 brown"
+      },
+      "e4": {
+        "source_png": "final_suite/public_geneval/e4/00273/samples/00001.png",
+        "sha256": "bb7a4216dcaae8c9a57e06004f0186c49d9abbca71c2574027512df5f870da15",
+        "box_xyxy": [
+          2126,
+          198,
+          2638,
+          710
+        ],
+        "correct": true,
+        "reason": ""
+      },
+      "e5": {
+        "source_png": "final_suite/public_geneval/e5/00273/samples/00001.png",
+        "sha256": "127efca86b03e18524be5240e267f29240435f0b8f6e9c1b948824d3afeca459",
+        "box_xyxy": [
+          2654,
+          198,
+          3166,
+          710
+        ],
+        "correct": false,
+        "reason": "expected red zebra>=1, found 0 red; and 1 brown"
+      }
+    },
+    "figure": "additional-examples.png"
+  },
+  {
+    "split": "public_geneval",
+    "tag": "color_attr",
+    "prompt": "a photo of a green couch and an orange umbrella",
+    "prompt_index": 476,
+    "slot": 1,
+    "seed": 259651317848152,
+    "label": "GenEval · Color Attribution",
+    "selection": "curated E4 success",
+    "criterion": "official GenEval task",
+    "tiles": {
+      "e0": {
+        "source_png": "final_suite/public_geneval/e0/00476/samples/00001.png",
+        "sha256": "f27237f08dff34e06469eb810c95b24353283edaffd2dbc65c1c3c5b40e9ac69",
+        "box_xyxy": [
+          14,
+          810,
+          526,
+          1322
+        ],
+        "correct": false,
+        "reason": "expected couch>=1, found 0"
+      },
+      "e1": {
+        "source_png": "final_suite/public_geneval/e1/00476/samples/00001.png",
+        "sha256": "9cafd881dcf8e9c2617ceb4191d2772ab2256b3a840826a053b060a6de3eee72",
+        "box_xyxy": [
+          542,
+          810,
+          1054,
+          1322
+        ],
+        "correct": false,
+        "reason": "expected couch>=1, found 0"
+      },
+      "e2": {
+        "source_png": "final_suite/public_geneval/e2/00476/samples/00001.png",
+        "sha256": "096ec96c54912fa5b981c6db2eb786256ae7e70f5330c90a862a8852be438936",
+        "box_xyxy": [
+          1070,
+          810,
+          1582,
+          1322
+        ],
+        "correct": false,
+        "reason": "expected couch>=1, found 0"
+      },
+      "e3": {
+        "source_png": "final_suite/public_geneval/e3/00476/samples/00001.png",
+        "sha256": "c2e140fae4b9eb0695f18a267b5dfd159255f9957a1f6c5930a305f6dbeda09e",
+        "box_xyxy": [
+          1598,
+          810,
+          2110,
+          1322
+        ],
+        "correct": false,
+        "reason": "expected couch>=1, found 0\nexpected umbrella>=1, found 0"
+      },
+      "e4": {
+        "source_png": "final_suite/public_geneval/e4/00476/samples/00001.png",
+        "sha256": "efda93e25617b42e05985d7c7dcc96dcc8d73211800d28b2881e63fb8c141bff",
+        "box_xyxy": [
+          2126,
+          810,
+          2638,
+          1322
+        ],
+        "correct": true,
+        "reason": ""
+      },
+      "e5": {
+        "source_png": "final_suite/public_geneval/e5/00476/samples/00001.png",
+        "sha256": "bc12b0c7ae11a88ec2ca5a37fd21a7db8cb14c40508bbfd812eae88ce5a27bc5",
+        "box_xyxy": [
+          2654,
+          810,
+          3166,
+          1322
+        ],
+        "correct": false,
+        "reason": "expected couch>=1, found 0"
+      }
+    },
+    "figure": "additional-examples.png"
+  },
+  {
+    "split": "public_geneval",
+    "tag": "color_attr",
+    "prompt": "a photo of a yellow suitcase and a brown bus",
+    "prompt_index": 515,
+    "slot": 0,
+    "seed": 12990107861771,
+    "label": "GenEval · Color Attribution",
+    "selection": "curated E4 success",
+    "criterion": "official GenEval task",
+    "tiles": {
+      "e0": {
+        "source_png": "final_suite/public_geneval/e0/00515/samples/00000.png",
+        "sha256": "9ef90d58fe88a2305e30f0fcebf01dcf519bdf53751438962ece2af786da6c60",
+        "box_xyxy": [
+          14,
+          1422,
+          526,
+          1934
+        ],
+        "correct": false,
+        "reason": "expected brown bus>=1, found 0 brown; and 1 black"
+      },
+      "e1": {
+        "source_png": "final_suite/public_geneval/e1/00515/samples/00000.png",
+        "sha256": "21094fe555dc67bfe06f09ef5deaa6feff5bd8aac22673f247a23cd5c207e061",
+        "box_xyxy": [
+          542,
+          1422,
+          1054,
+          1934
+        ],
+        "correct": false,
+        "reason": "expected bus>=1, found 0"
+      },
+      "e2": {
+        "source_png": "final_suite/public_geneval/e2/00515/samples/00000.png",
+        "sha256": "e927ee0ed60228329bf67d9de214c8fb7a610f1724b3c91a94ef5d1075efc1f5",
+        "box_xyxy": [
+          1070,
+          1422,
+          1582,
+          1934
+        ],
+        "correct": false,
+        "reason": "expected bus>=1, found 0"
+      },
+      "e3": {
+        "source_png": "final_suite/public_geneval/e3/00515/samples/00000.png",
+        "sha256": "b2e355692bdda3a795c2b453749ea1af156a7d5d29079073d5d9a0c04c241dba",
+        "box_xyxy": [
+          1598,
+          1422,
+          2110,
+          1934
+        ],
+        "correct": false,
+        "reason": "expected suitcase>=1, found 0\nexpected bus>=1, found 0"
+      },
+      "e4": {
+        "source_png": "final_suite/public_geneval/e4/00515/samples/00000.png",
+        "sha256": "9fde7b3f8fa59e5ec789ad30196078fec6de0e5889451f007eb10ead915f406e",
+        "box_xyxy": [
+          2126,
+          1422,
+          2638,
+          1934
+        ],
+        "correct": true,
+        "reason": ""
+      },
+      "e5": {
+        "source_png": "final_suite/public_geneval/e5/00515/samples/00000.png",
+        "sha256": "cbc488dd50f71514239b48cfb807326ba0a8aa7c3223484f44c736edddbbb94e",
+        "box_xyxy": [
+          2654,
+          1422,
+          3166,
+          1934
+        ],
+        "correct": false,
+        "reason": "expected bus>=1, found 0"
+      }
+    },
+    "figure": "additional-examples.png"
+  },
+  {
+    "split": "public_geneval",
+    "tag": "color_attr",
+    "prompt": "a photo of a yellow skateboard and an orange computer mouse",
+    "prompt_index": 459,
+    "slot": 2,
+    "seed": 196414403150413,
+    "label": "GenEval · Color Attribution",
+    "selection": "curated E4 success",
+    "criterion": "official GenEval task",
+    "tiles": {
+      "e0": {
+        "source_png": "final_suite/public_geneval/e0/00459/samples/00002.png",
+        "sha256": "626a55316f77d287e106928b90a450d4228123f33eae5e26a35bdfff8eb338bb",
+        "box_xyxy": [
+          14,
+          2034,
+          526,
+          2546
+        ],
+        "correct": false,
+        "reason": "expected skateboard>=1, found 0\nexpected computer mouse>=1, found 0"
+      },
+      "e1": {
+        "source_png": "final_suite/public_geneval/e1/00459/samples/00002.png",
+        "sha256": "9e214ec6da247542a632aac0107a794e883a6110d0e24f71f708f385070c5f33",
+        "box_xyxy": [
+          542,
+          2034,
+          1054,
+          2546
+        ],
+        "correct": false,
+        "reason": "expected computer mouse>=1, found 0"
+      },
+      "e2": {
+        "source_png": "final_suite/public_geneval/e2/00459/samples/00002.png",
+        "sha256": "85a23a2416c20fae43fb90d4acaacb9fff6e5b7d0ac8d11a7324616a24737a3a",
+        "box_xyxy": [
+          1070,
+          2034,
+          1582,
+          2546
+        ],
+        "correct": false,
+        "reason": "expected computer mouse>=1, found 0"
+      },
+      "e3": {
+        "source_png": "final_suite/public_geneval/e3/00459/samples/00002.png",
+        "sha256": "be69f8df73fe551c883447eb2c6a009213ec3b19e48f3addbfa7e25d87d8bb1c",
+        "box_xyxy": [
+          1598,
+          2034,
+          2110,
+          2546
+        ],
+        "correct": false,
+        "reason": "expected skateboard>=1, found 0\nexpected computer mouse>=1, found 0"
+      },
+      "e4": {
+        "source_png": "final_suite/public_geneval/e4/00459/samples/00002.png",
+        "sha256": "95ce7f259851b125d74f2194440e96bb4e3496317b5edf34437d927169a79628",
+        "box_xyxy": [
+          2126,
+          2034,
+          2638,
+          2546
+        ],
+        "correct": true,
+        "reason": ""
+      },
+      "e5": {
+        "source_png": "final_suite/public_geneval/e5/00459/samples/00002.png",
+        "sha256": "2f0ea8fbca02a6ca87495f0373fe59687c5aace64277a6e19938aa0ee77a93b8",
+        "box_xyxy": [
+          2654,
+          2034,
+          3166,
+          2546
+        ],
+        "correct": false,
+        "reason": "expected computer mouse>=1, found 0"
+      }
+    },
+    "figure": "additional-examples.png"
   }
 ]

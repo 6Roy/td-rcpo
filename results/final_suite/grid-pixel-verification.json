@@ -1,6 +1,8 @@
 {
   "pixel_identical_blind_tiles": 500,
-  "pixel_identical_showcase_tiles": 18,
-  "showcase_sha256": "0e3754d5e3b0b6500ccb70d3b5e05e4a42ba5369e76f3048536579c366ef99d7",
-  "showcase_prompts_sha256": "7b43e2469e7408947c8f2098f844c27d76da12a0ae5a1a317add3f3dfd43f9ad"
+  "pixel_identical_showcase_tiles": 30,
+  "showcase_sha256": "951ddef94c0d4902d607b6e0137e6d8efb11a544bcfc560a11ad336d8146c0e4",
+  "showcase_prompts_sha256": "58760aa71dcbe92030804bbc75ea31ebb685855e54f2477ec1e61f8bd58f2840",
+  "pixel_identical_additional_tiles": 24,
+  "additional_examples_sha256": "6a6c858380e1cc95560a9de20379cd546b35a6f59705012df033587ef06ed110"
 }
