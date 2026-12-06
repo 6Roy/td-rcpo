@@ -2,17 +2,17 @@
   {
     "split": "public_geneval",
     "tag": "counting",
-    "prompt": "a photo of three birds",
-    "prompt_index": 247,
-    "slot": 1,
-    "seed": 251406788427331,
+    "prompt": "a photo of four buses",
+    "prompt_index": 258,
+    "slot": 3,
+    "seed": 169091686956325,
     "label": "GenEval · Counting",
     "selection": "curated E4 success",
     "criterion": "official GenEval task",
     "tiles": {
       "e0": {
-        "source_png": "final_suite/public_geneval/e0/00247/samples/00001.png",
-        "sha256": "059e89883d54f59fe7433a6b6cd3f6bc4e81317d3058e20c139d7cf2697f8f28",
+        "source_png": "final_suite/public_geneval/e0/00258/samples/00003.png",
+        "sha256": "555e2bee420fb4dacfc6b503798073bf6a2f9f3287fc459670fbe2fd04f8caa4",
         "box_xyxy": [
           14,
           198,
@@ -20,11 +20,11 @@
           710
         ],
         "correct": false,
-        "reason": "expected bird>=3, found 2"
+        "reason": "expected bus>=4, found 2"
       },
       "e1": {
-        "source_png": "final_suite/public_geneval/e1/00247/samples/00001.png",
-        "sha256": "35d2d6c27007c3f2c93d6f6287bf4fad48ab30256ca56de62aeca7399fb7c3b2",
+        "source_png": "final_suite/public_geneval/e1/00258/samples/00003.png",
+        "sha256": "697d17848e82af49ea425004c08e2079049b507135d2c25f3692967014638618",
         "box_xyxy": [
           542,
           198,
@@ -32,11 +32,11 @@
           710
         ],
         "correct": false,
-        "reason": "expected bird>=3, found 2"
+        "reason": "expected bus>=4, found 2"
       },
       "e2": {
-        "source_png": "final_suite/public_geneval/e2/00247/samples/00001.png",
-        "sha256": "5ff07c68de0a77ec4082d752fd39bd9f02f2ffc154d57e3f34713ee660c17f0a",
+        "source_png": "final_suite/public_geneval/e2/00258/samples/00003.png",
+        "sha256": "5cfc3927bf40cbcdaa77a5a82731948006a98b662b734063b75ed2bcdc2ebdd7",
         "box_xyxy": [
           1070,
           198,
@@ -44,11 +44,11 @@
           710
         ],
         "correct": false,
-        "reason": "expected bird>=3, found 2"
+        "reason": "expected bus>=4, found 2"
       },
       "e3": {
-        "source_png": "final_suite/public_geneval/e3/00247/samples/00001.png",
-        "sha256": "3950df014ce787a01c4839a58dc73143db1c6af13dd474e70f1fc288c92251f7",
+        "source_png": "final_suite/public_geneval/e3/00258/samples/00003.png",
+        "sha256": "5c5590f606d423c112028c0144001efd06af3b89638ee6eb0d5b2cca531f8e23",
         "box_xyxy": [
           1598,
           198,
@@ -56,11 +56,11 @@
           710
         ],
         "correct": false,
-        "reason": "expected bird>=3, found 2"
+        "reason": "expected bus>=4, found 0"
       },
       "e4": {
-        "source_png": "final_suite/public_geneval/e4/00247/samples/00001.png",
-        "sha256": "7c132be9c2e6757c5fbdd1eb27c3eb7d7d5e5eb4f6b49923a16e216575dc3aea",
+        "source_png": "final_suite/public_geneval/e4/00258/samples/00003.png",
+        "sha256": "0b73d9c6ba3b86ce1fd8a58b4bbbfb4ab1e13bee9af8e4a6b9f74e995d5a6308",
         "box_xyxy": [
           2126,
           198,
@@ -71,8 +71,8 @@
         "reason": ""
       },
       "e5": {
-        "source_png": "final_suite/public_geneval/e5/00247/samples/00001.png",
-        "sha256": "571399a93c18c0282a33c640caeb3f58673d769a5fad99f753bf1eb63b5ded3e",
+        "source_png": "final_suite/public_geneval/e5/00258/samples/00003.png",
+        "sha256": "d4c32709377b55a051a4127181636be9ea5d2161e6741b087d2ee83a97c6c028",
         "box_xyxy": [
           2654,
           198,
@@ -80,24 +80,24 @@
           710
         ],
         "correct": false,
-        "reason": "expected bird>=3, found 2"
+        "reason": "expected bus>=4, found 1"
       }
     }
   },
   {
     "split": "public_geneval",
     "tag": "two_object",
-    "prompt": "a photo of a toaster and an oven",
-    "prompt_index": 82,
+    "prompt": "a photo of a tie and a broccoli",
+    "prompt_index": 160,
     "slot": 3,
-    "seed": 206828584675510,
+    "seed": 15161920577486,
     "label": "GenEval · Two Objects",
     "selection": "curated E4 success",
     "criterion": "official GenEval task",
     "tiles": {
       "e0": {
-        "source_png": "final_suite/public_geneval/e0/00082/samples/00003.png",
-        "sha256": "fc9e0f1b0021ba90edccb552dc1e81669278a7e88f4319a4454ae6e0ff214636",
+        "source_png": "final_suite/public_geneval/e0/00160/samples/00003.png",
+        "sha256": "6c370d0b572f09250125cdd8db8c4352c0ef158b2080973fce380e4b4d673ddd",
         "box_xyxy": [
           14,
           810,
@@ -105,11 +105,11 @@
           1322
         ],
         "correct": false,
-        "reason": "expected toaster>=1, found 0"
+        "reason": "expected tie>=1, found 0"
       },
       "e1": {
-        "source_png": "final_suite/public_geneval/e1/00082/samples/00003.png",
-        "sha256": "f62d6329aff28e8ec30edc5c87a42d0790ce8874fdb1556c3c3b0acefe467edb",
+        "source_png": "final_suite/public_geneval/e1/00160/samples/00003.png",
+        "sha256": "af585060f73445a4424c32dc141f4b4c68b24c238a8f95f134ae5bc1ab006d6b",
         "box_xyxy": [
           542,
           810,
@@ -117,11 +117,11 @@
           1322
         ],
         "correct": false,
-        "reason": "expected toaster>=1, found 0"
+        "reason": "expected tie>=1, found 0"
       },
       "e2": {
-        "source_png": "final_suite/public_geneval/e2/00082/samples/00003.png",
-        "sha256": "110dff39d9b72eb399565c01bdd23b94fce1d01066b8656076eff3a0c298c9e4",
+        "source_png": "final_suite/public_geneval/e2/00160/samples/00003.png",
+        "sha256": "ec6188eeb1893589244e5305bd151ba8589181ed4ce9871bde2035235b68ad61",
         "box_xyxy": [
           1070,
           810,
@@ -129,11 +129,11 @@
           1322
         ],
         "correct": false,
-        "reason": "expected toaster>=1, found 0"
+        "reason": "expected tie>=1, found 0"
       },
       "e3": {
-        "source_png": "final_suite/public_geneval/e3/00082/samples/00003.png",
-        "sha256": "079c328eff11c96edc37b9ade320b4f6270fdb4efdece9e84c4bbca36105dd1a",
+        "source_png": "final_suite/public_geneval/e3/00160/samples/00003.png",
+        "sha256": "a35d8df028765ea0e1aeda7246cef857faafc7ccecad107c964e698db47b2c9c",
         "box_xyxy": [
           1598,
           810,
@@ -141,11 +141,11 @@
           1322
         ],
         "correct": false,
-        "reason": "expected toaster>=1, found 0\nexpected oven>=1, found 0"
+        "reason": "expected tie>=1, found 0"
       },
       "e4": {
-        "source_png": "final_suite/public_geneval/e4/00082/samples/00003.png",
-        "sha256": "2913bf9254b3f2a5f8fb01222c6b60b83e6aa35760d6fa0ef5b6507a118690cb",
+        "source_png": "final_suite/public_geneval/e4/00160/samples/00003.png",
+        "sha256": "fd280fe88da0e7e36dcc05f211d254ebd8b5f0fadb56c14f35a32b865d56ae5a",
         "box_xyxy": [
           2126,
           810,
@@ -156,8 +156,8 @@
         "reason": ""
       },
       "e5": {
-        "source_png": "final_suite/public_geneval/e5/00082/samples/00003.png",
-        "sha256": "87308c89b005240b7eb99981434a4dd01d550e24bc9994cbe76eeb661e297daa",
+        "source_png": "final_suite/public_geneval/e5/00160/samples/00003.png",
+        "sha256": "b1af448bc338bd2a64ad1818d393929674e38c7cab9146260208d8d38f903451",
         "box_xyxy": [
           2654,
           810,
@@ -165,24 +165,24 @@
           1322
         ],
         "correct": false,
-        "reason": "expected toaster>=1, found 0"
+        "reason": "expected tie>=1, found 0"
       }
     }
   },
   {
     "split": "public_geneval",
     "tag": "position",
-    "prompt": "a photo of a sandwich below a knife",
-    "prompt_index": 416,
-    "slot": 3,
-    "seed": 74898152035269,
+    "prompt": "a photo of a bench left of a bear",
+    "prompt_index": 406,
+    "slot": 0,
+    "seed": 10453154716466,
     "label": "GenEval · Position",
     "selection": "curated E4 success",
     "criterion": "official GenEval task",
     "tiles": {
       "e0": {
-        "source_png": "final_suite/public_geneval/e0/00416/samples/00003.png",
-        "sha256": "9e452032f6aaae34c7edf109faa2a38e8e546aad59c78f335dc67ee4c2c31a2b",
+        "source_png": "final_suite/public_geneval/e0/00406/samples/00000.png",
+        "sha256": "6c2a381dc6b0f208b82bf2ef23324c8c6aa6b8f9ffcddbc8bf90fd5279c1895c",
         "box_xyxy": [
           14,
           1422,
@@ -190,23 +190,23 @@
           1934
         ],
         "correct": false,
-        "reason": "expected sandwich below target, found above target"
+        "reason": "expected bear>=1, found 0\nno target for bench to be left of"
       },
       "e1": {
-        "source_png": "final_suite/public_geneval/e1/00416/samples/00003.png",
-        "sha256": "a933998372af561f417ebb8044863f61ef9bd6dae482f8aca88b37fe22c17aaa",
+        "source_png": "final_suite/public_geneval/e1/00406/samples/00000.png",
+        "sha256": "cac34d93375456b77870d97aa81669f7b5ffa9cfc52da563a904c2e0996425f9",
         "box_xyxy": [
           542,
           1422,
           1054,
           1934
         ],
-        "correct": false,
-        "reason": "expected sandwich below target, found right of target"
+        "correct": true,
+        "reason": ""
       },
       "e2": {
-        "source_png": "final_suite/public_geneval/e2/00416/samples/00003.png",
-        "sha256": "2ee32e18b1eb2be700b8c36db7c80d21cd4cacb5eaa489544c5e54be80771b19",
+        "source_png": "final_suite/public_geneval/e2/00406/samples/00000.png",
+        "sha256": "4192e21cbd8b6b851a799898aa8b8b262cfd2c2cce7934d546edbe57fabde8c7",
         "box_xyxy": [
           1070,
           1422,
@@ -214,11 +214,11 @@
           1934
         ],
         "correct": false,
-        "reason": "expected sandwich below target, found above target"
+        "reason": "expected bear>=1, found 0\nno target for bench to be left of"
       },
       "e3": {
-        "source_png": "final_suite/public_geneval/e3/00416/samples/00003.png",
-        "sha256": "beaebd38f16d97e11fd52327195fd7abc3b5c8cef88a4260cda54f89b6c3f8ac",
+        "source_png": "final_suite/public_geneval/e3/00406/samples/00000.png",
+        "sha256": "fe3372148ddcd7bc2bb6e8fbb2348c3b1533899ed371a0f9a91bc45b793d349f",
         "box_xyxy": [
           1598,
           1422,
@@ -226,11 +226,11 @@
           1934
         ],
         "correct": false,
-        "reason": "expected sandwich>=1, found 0"
+        "reason": "expected bear>=1, found 0\nexpected bench>=1, found 0"
       },
       "e4": {
-        "source_png": "final_suite/public_geneval/e4/00416/samples/00003.png",
-        "sha256": "be44e5f1f89a083039056b0787dd40685a8c7bdcf43b4fb6fd9cf8b609b5bc69",
+        "source_png": "final_suite/public_geneval/e4/00406/samples/00000.png",
+        "sha256": "dc7c74a744d4882959c92b03452de95165bb8ef0186a4a45c2f7ab839cea0372",
         "box_xyxy": [
           2126,
           1422,
@@ -241,8 +241,8 @@
         "reason": ""
       },
       "e5": {
-        "source_png": "final_suite/public_geneval/e5/00416/samples/00003.png",
-        "sha256": "11e0154dc411d59f22f5f98bce34a00808c0b0a20d7007f488f6762296d121fd",
+        "source_png": "final_suite/public_geneval/e5/00406/samples/00000.png",
+        "sha256": "24af9354ac4d7532a7e2f81a9690d449b58149c4e8802d566d0e261b9d7a6cf7",
         "box_xyxy": [
           2654,
           1422,
@@ -250,116 +250,7 @@
           1934
         ],
         "correct": false,
-        "reason": "expected sandwich below target, found above target"
-      }
-    }
-  },
-  {
-    "split": "test_comp_ood",
-    "tag": "count",
-    "prompt": "2 oranges to the left of 2 chairs",
-    "id": "c1c837df4f5a056a",
-    "slot": 0,
-    "seed": 213065675001690,
-    "label": "Composition OOD",
-    "selection": "curated E4 success",
-    "criterion": "independent Mask2Former exact counts",
-    "tiles": {
-      "e0": {
-        "source_png": "phase12/e0/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "9d712344e775797db78c77fb3e4dc8b1b11e569b9e6ff8466898ab94c968f46f",
-        "box_xyxy": [
-          14,
-          2034,
-          526,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 0,
-          "rel_acc": 0,
-          "joint_acc": 0
-        },
-        "pickscore": 0.8380853533744812
-      },
-      "e1": {
-        "source_png": "final_suite/e1/eval/step_400/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "1c7ba8d6bc26e162466624315432bfcfb63f6b2cbf70f3ffc86e195aba7fa4ba",
-        "box_xyxy": [
-          542,
-          2034,
-          1054,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 0,
-          "rel_acc": 1,
-          "joint_acc": 0
-        },
-        "pickscore": 0.8261577486991882
-      },
-      "e2": {
-        "source_png": "final_suite/e2/eval/step_400/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "378803ff2689e9423a93c5c33ca56a5d9362e3adca94d50c4f2b86353c6c7dba",
-        "box_xyxy": [
-          1070,
-          2034,
-          1582,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 0,
-          "rel_acc": 0,
-          "joint_acc": 0
-        },
-        "pickscore": 0.8582905530929565
-      },
-      "e3": {
-        "source_png": "final_suite/e3/eval/step_400/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "ecc2358ec23a578b3c132c069632d4ab62f912a6a3771545720de199d1eb5e6d",
-        "box_xyxy": [
-          1598,
-          2034,
-          2110,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 0,
-          "rel_acc": 0,
-          "joint_acc": 0
-        },
-        "pickscore": 0.8212423920631409
-      },
-      "e4": {
-        "source_png": "final_suite/e4/eval/step_400/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "44ab3166744cd0a90a3817b867ca9c4bf9364eb89dc07d5a5b020462705f8ed5",
-        "box_xyxy": [
-          2126,
-          2034,
-          2638,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 1,
-          "rel_acc": 0,
-          "joint_acc": 0
-        },
-        "pickscore": 0.886329174041748
-      },
-      "e5": {
-        "source_png": "final_suite/e5/eval/step_400/test_comp_ood/c1c837df4f5a056a/0.png",
-        "sha256": "266d05770e0033db570733be50b8c2420e23b5c87efac79d04b8e7f76a530cee",
-        "box_xyxy": [
-          2654,
-          2034,
-          3166,
-          2546
-        ],
-        "geneval": {
-          "count_acc": 0,
-          "rel_acc": 0,
-          "joint_acc": 0
-        },
-        "pickscore": 0.8580591082572937
+        "reason": "expected bear>=1, found 0\nno target for bench to be left of"
       }
     }
   }

@@ -14,7 +14,7 @@ TD-RCPO scored **56.6%** on official GenEval, compared with **53.2%** for the pr
 | [Official GenEval records](results/final_suite/public_geneval) | Task scores for 553 prompts and four seeds per policy, with individual image decisions. |
 | [Per-prompt scores](results/final_suite/per_prompt_metrics.csv) and [bootstrap intervals](results/final_suite/paired_bootstrap.json) | Measurements and 1,000-resample paired intervals on the two OOD splits. |
 | [Learning curves](results/final_suite/goodhart_curves.csv) and [dual trajectories](results/final_suite/dual_trajectory.csv) | Checkpoint accuracy and per-update multiplier records. |
-| [Figure 5 manifest](results/final_suite/showcase-prompts.json) | Prompts, shared seeds, image hashes, and evaluator decisions for all 24 selected tiles. |
+| [Figure 5 manifest](results/final_suite/showcase-prompts.json) | Prompts, shared seeds, image hashes, and evaluator decisions for all 18 selected tiles. |
 | [Pilot records](results/stability) and [collapse diagnostics](results/val200/forensics_step1) | The two 50-step KL comparisons, earlier training traces, and pixel statistics. |
 
 ## Recompute the reported results
