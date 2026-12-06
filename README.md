@@ -1,6 +1,6 @@
 # Timestep-Disentangled Constrained Flow-GRPO
 
-Code and supporting measurements for Yuxiang Song’s ME2502 final project on compositional image generation. TD-RCPO assigns more of the counting and spatial-relation reward to early denoising steps and more of the image-preference reward to later steps. Five methods trained for 400 updates each on Stable Diffusion 3.5 Medium with four H100 GPUs.
+Code and supporting measurements for ME2502 final project on compositional image generation. TD-RCPO assigns more of the counting and spatial-relation reward to early denoising steps and more of the image-preference reward to later steps. Five methods trained for 400 updates each on Stable Diffusion 3.5 Medium with four H100 GPUs.
 
 TD-RCPO scored **56.6%** on official GenEval, compared with **53.2%** for the pretrained model. On held-out object combinations it produced the exact counts in 13 of 400 images. Across the three custom splits, none of its 1,200 images satisfied both exact counts and the requested relation. The [results tables](results/final_suite/summary_tables.md) give the metrics for all six policies.
 
