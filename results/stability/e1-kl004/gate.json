@@ -1,0 +1,83 @@
+{
+  "candidate": "e1-kl004",
+  "beta_kl": 0.04,
+  "split": "val_id",
+  "prompts": 100,
+  "seeds_per_prompt": 4,
+  "epsilon_std": 0.5,
+  "pick_below": 0.8034108770143017,
+  "e0": {
+    "count_acc": 0.035,
+    "rel_acc": 0.0975,
+    "joint_acc": 0.0075,
+    "pick": 0.8201673211157322,
+    "q": -4.116151863797768e-16,
+    "violation_rate": 0.35,
+    "r_c": 0.36676299167199894,
+    "successes": {
+      "count_acc": 14,
+      "rel_acc": 39,
+      "joint_acc": 3
+    },
+    "n_images": 400
+  },
+  "e1": {
+    "count_acc": 0.0125,
+    "rel_acc": 0.075,
+    "joint_acc": 0.0,
+    "pick": 0.8183645264804363,
+    "q": -0.05379406944525832,
+    "violation_rate": 0.3575,
+    "r_c": 0.35814482313291274,
+    "successes": {
+      "count_acc": 5,
+      "rel_acc": 30,
+      "joint_acc": 0
+    },
+    "n_images": 400
+  },
+  "training": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.3.0a0+6ddf5cf85e.nv24.04",
+    "cuda": "12.4",
+    "steps": 50,
+    "beta_kl": 0.04,
+    "lr": 0.0001,
+    "world_size": 1,
+    "groups_per_rank": 4,
+    "global_batch": 16,
+    "kl_step_1": 0.0,
+    "kl_final": 0.0009648822597227991,
+    "kl_max": 0.001125049078837037,
+    "grad_max": 0.014590502716600895,
+    "ratio_max_abs_error": 0.0,
+    "rc_first10": 0.3815890669822693,
+    "rc_last10": 0.38396967500448226,
+    "rc_mean": 0.36807309806346894,
+    "rc_windows_10": [
+      0.3815890669822693,
+      0.37838239371776583,
+      0.3411662295460701,
+      0.3552581250667572,
+      0.38396967500448226
+    ],
+    "rc_slope_per_step": 1.0913959642846562e-05,
+    "eta_after": {
+      "0": 0.0,
+      "50": 0.0
+    },
+    "eta_min": 0.0,
+    "eta_max": 0.0,
+    "eta_at_cap_steps": 0,
+    "adapter_sha256": "9fa8fa1d13e9cb6b10c43b1b716e643f1f56a9ac360701f040f37dcd28f0ac2f"
+  },
+  "criteria": {
+    "training_rc_up": true,
+    "training_rc_above_038": true,
+    "geneval_count_above_e0": false,
+    "geneval_joint_above_e0": false,
+    "pick_above_078": true
+  },
+  "numeric_pass": false,
+  "preview_sha256": "2c2de17e5f7591d0a8674f746703610e22c52bee857041d4fbce652bf6cf9578"
+}

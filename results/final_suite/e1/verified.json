@@ -1,0 +1,8 @@
+{
+  "method": "flow_grpo",
+  "steps": 400,
+  "max_gpu_allocated_bytes": 24735773696,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch_version": "2.3.0a0+6ddf5cf85e.nv24.04",
+  "cuda": "12.4"
+}

@@ -1,0 +1,1 @@
+{"nodes": 4, "gpus_per_node": 1, "world_size": 4, "gpu": "NVIDIA H100 80GB HBM3", "torch": "2.3.0a0+6ddf5cf85e.nv24.04", "cuda": "12.4", "nccl": [2, 21, 5], "algorithm": "Ring", "protocol": "Simple", "channels": 1}

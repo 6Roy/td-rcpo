@@ -1,0 +1,39 @@
+{
+  "files": {
+    "flow_grpo/counting.py": "ec711b68f09b3714fb8cab6ab68d879f60b9408a67c674de812bd71ac9d4f621",
+    "flow_grpo/counting_checkpoint.py": "55853d09645653c12d782532044ed3f7588a6420c3873e01559bb43fdcc65567",
+    "flow_grpo/counting_eval.py": "3cf358f37898eceeb2853eeb37dbd4872e2fd4d969248a15aa24afb61c9995aa",
+    "flow_grpo/counting_suite.py": "38429aea32a01f37af0a426ea94d590c352393ba5db4babf442bd760c8feab21",
+    "flow_grpo/sd3_policy.py": "4ed3782ec3c25e46b611361d0fe6620d515929189768539868e15dff28fe3951",
+    "flow_grpo/stat_tracking.py": "099844e883d36f4223398e655d537ffc3b250449921e46ca155e3d30855a7726",
+    "flow_grpo/ema.py": "97704c3b83edfe7ca938aa2440515471a3e5191496bf15b80bb1f5f79771fed2",
+    "flow_grpo/diffusers_patch/sd3_pipeline_with_logprob.py": "643391e1a7bada01d11ea010dc6c4c47f03315cc2fa408f16da51c515a9da0b8",
+    "flow_grpo/diffusers_patch/sd3_sde_with_logprob.py": "4ba34220d7f856b4f6aae8f27f7af3ccd3591df597dd53b5dcb5237066e25075",
+    "scripts/train_counting.py": "664aacbd4df34d4b1e655c703eeb1a82ebef8926ceb64c1a520dc9ed88d73236",
+    "scripts/score_counting_audit.py": "1bb61f6426001f716107a6dfa58977f40775b9ac7d5a473ae5cd531114f7babc",
+    "scripts/score_counting_geneval.py": "c52f18de9badaff0464e3c90bba885dfe10aab49fd61ec108fd70aa0a0a622cc",
+    "scripts/evaluate_all.py": "bd5a3b2e27b8af22c19056b29158f28910fd143ce8f591597d37e698792920c0",
+    "scripts/counting_suite_workers.py": "e1db34debedb5740d3425d05f1442a844961abcd447448fccc0a275b5924665e",
+    "scripts/counting_public_geneval.py": "c3955834e5c75157b58805bc2ed9bff07fcb5146094e8a82b97294f2ec22ab3b",
+    "scripts/counting_final_assets.py": "c473611216a6a3898cf582bffcf887d2f0e32b084ceb560248eaee3eb00ce771",
+    "scripts/report_counting_final.py": "468453868136e6aa62029ea6585a9dc98a0c2bbc757e15aebd434bdfb63832a1",
+    "scripts/single_node/counting_final_suite.sh": "c82316a1dae2fb126c51d61886a1e5904653370cfa4b1842caa83c82f6363d1b",
+    "dataset/hard_counting/train.jsonl": "4eec41170ab3c33e3a32196f655a14800ad359f5147df5bfe017206274d573df",
+    "dataset/hard_counting/val_id.jsonl": "f15f5af8ddc7716854f1f11ecd60e54ad1d2279e9023a4a76eea226cbcb7fb37",
+    "dataset/hard_counting/test_comp_ood.jsonl": "a0309f7df16f7cc598235e2b4619cd0768775f119d39cc736424efb50f510dde",
+    "dataset/hard_counting/test_count_ood.jsonl": "2e7377b2c31e72c418e65b4712182fd0f76ca7cae6461a63a8a5ef0b1a41b106"
+  },
+  "world_size": 4,
+  "ddp": "Ring/Simple/1 channel",
+  "steps": 400,
+  "epsilon": 0.25,
+  "methods": 5,
+  "public_geneval": {
+    "commit": "af4902f24d3ca90ebbb446dd9891a59e0f82725f",
+    "prompts": 553,
+    "seeds": 4,
+    "prompt_sha256": "5c48e0813e812e3c373fa5c8ed07a8f0a483be30272b4427b0559c8048e67c13"
+  },
+  "gardo_source": "ea6e560c4c6a359f0dca1bcc887a937333af124c",
+  "topology": "first verified four full H100 ranks, fixed node count thereafter"
+}

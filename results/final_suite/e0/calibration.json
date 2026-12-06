@@ -1,0 +1,9 @@
+{
+  "mean": 0.8201673211157322,
+  "std": 0.03351288820286096,
+  "q0": 0.0,
+  "n": 400,
+  "split": "val_id",
+  "base": "models/sd35",
+  "seed_rule": "int(prompt_id[:12],16)+sample_index"
+}

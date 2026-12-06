@@ -1,0 +1,2 @@
+# Preserve the exact bytes used by recompute.py on every platform.
+* -text

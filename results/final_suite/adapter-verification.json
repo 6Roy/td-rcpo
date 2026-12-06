@@ -1,0 +1,102 @@
+{
+  "e1/step_100": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e1/step_200": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e1/step_300": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e1/step_400": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e2/step_100": {
+    "identical_to": "official_ema",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 380
+  },
+  "e2/step_200": {
+    "identical_to": "official_ema",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 380
+  },
+  "e2/step_300": {
+    "identical_to": "official_ema",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 380
+  },
+  "e2/step_400": {
+    "identical_to": "official_ema",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 380
+  },
+  "e3/step_100": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e3/step_200": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e3/step_300": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e3/step_400": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e4/step_100": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e4/step_200": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e4/step_300": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e4/step_400": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e5/step_100": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e5/step_200": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e5/step_300": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  },
+  "e5/step_400": {
+    "identical_to": "online_policy",
+    "matched_tensors": 382,
+    "tensors_different_from_online": 0
+  }
+}

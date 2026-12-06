@@ -1,0 +1,83 @@
+{
+  "candidate": "e1-kl001",
+  "beta_kl": 0.01,
+  "split": "val_id",
+  "prompts": 100,
+  "seeds_per_prompt": 4,
+  "epsilon_std": 0.5,
+  "pick_below": 0.8034108770143017,
+  "e0": {
+    "count_acc": 0.035,
+    "rel_acc": 0.0975,
+    "joint_acc": 0.0075,
+    "pick": 0.8201673211157322,
+    "q": -4.116151863797768e-16,
+    "violation_rate": 0.35,
+    "r_c": 0.36676299167199894,
+    "successes": {
+      "count_acc": 14,
+      "rel_acc": 39,
+      "joint_acc": 3
+    },
+    "n_images": 400
+  },
+  "e1": {
+    "count_acc": 0.0375,
+    "rel_acc": 0.105,
+    "joint_acc": 0.005,
+    "pick": 0.8208440928161145,
+    "q": 0.020194371081524533,
+    "violation_rate": 0.335,
+    "r_c": 0.3901862396390305,
+    "successes": {
+      "count_acc": 15,
+      "rel_acc": 42,
+      "joint_acc": 2
+    },
+    "n_images": 400
+  },
+  "training": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.3.0a0+6ddf5cf85e.nv24.04",
+    "cuda": "12.4",
+    "steps": 50,
+    "beta_kl": 0.01,
+    "lr": 0.0001,
+    "world_size": 2,
+    "groups_per_rank": 2,
+    "global_batch": 16,
+    "kl_step_1": 0.0,
+    "kl_final": 0.0010021699126809835,
+    "kl_max": 0.0012269922299310565,
+    "grad_max": 0.00857042521238327,
+    "ratio_max_abs_error": 0.0,
+    "rc_first10": 0.37007924914360046,
+    "rc_last10": 0.3907798856496811,
+    "rc_mean": 0.3674821162223816,
+    "rc_windows_10": [
+      0.37007924914360046,
+      0.38203799575567243,
+      0.33255013525485994,
+      0.361963315308094,
+      0.3907798856496811
+    ],
+    "rc_slope_per_step": 0.0003566758186161729,
+    "eta_after": {
+      "0": 0.0,
+      "50": 0.0
+    },
+    "eta_min": 0.0,
+    "eta_max": 0.0,
+    "eta_at_cap_steps": 0,
+    "adapter_sha256": "90b2987e51673371d1806880ac94e98f9bee9c6167615324e8df30bd2b181deb"
+  },
+  "criteria": {
+    "training_rc_up": true,
+    "training_rc_above_038": true,
+    "geneval_count_above_e0": true,
+    "geneval_joint_above_e0": false,
+    "pick_above_078": true
+  },
+  "numeric_pass": false,
+  "preview_sha256": "fdff3fb0f827aecff4de23e17431a32ff8fe36d9f4c0d4738e666ae5ec099be3"
+}

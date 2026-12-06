@@ -1,0 +1,10 @@
+{
+  "step": 400,
+  "n": 16,
+  "batch": "final train prompts and seeds after the update",
+  "pick": 0.8261046409606934,
+  "r_c": 0.41811755299568176,
+  "pick_above_075": true,
+  "rc_above_010": true,
+  "anomaly": false
+}

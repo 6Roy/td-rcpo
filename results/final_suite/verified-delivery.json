@@ -1,0 +1,17 @@
+{
+  "training_steps": 2000,
+  "verified_adapters": 20,
+  "independent_final_images": 7200,
+  "official_images": 13272,
+  "goodhart_rows": 25,
+  "reproduced_paired_intervals": 90,
+  "blinded_grids": 100,
+  "report_assets": [
+    "causal_routing_ablation",
+    "dual_dynamics",
+    "goodhart_gap",
+    "pareto_frontier",
+    "showcase"
+  ],
+  "verified_source_files": 22
+}
