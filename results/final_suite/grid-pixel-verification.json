@@ -1,24 +1,6 @@
 {
   "pixel_identical_blind_tiles": 500,
   "pixel_identical_showcase_tiles": 18,
-  "showcase_sha256": "55bce881e69914927947a944da8e0471d2040aa9c853c1420ff7c8d71d5de71d",
-  "showcase_prompts_sha256": "7b43e2469e7408947c8f2098f844c27d76da12a0ae5a1a317add3f3dfd43f9ad",
-  "table2_quality_violation_rates": {
-    "test_comp_ood": {
-      "e0": 0.3975,
-      "e1": 0.345,
-      "e2": 0.365,
-      "e3": 0.87,
-      "e4": 0.2875,
-      "e5": 0.3675
-    },
-    "test_count_ood": {
-      "e0": 0.485,
-      "e1": 0.3925,
-      "e2": 0.45,
-      "e3": 0.955,
-      "e4": 0.37,
-      "e5": 0.4925
-    }
-  }
+  "showcase_sha256": "0e3754d5e3b0b6500ccb70d3b5e05e4a42ba5369e76f3048536579c366ef99d7",
+  "showcase_prompts_sha256": "7b43e2469e7408947c8f2098f844c27d76da12a0ae5a1a317add3f3dfd43f9ad"
 }
